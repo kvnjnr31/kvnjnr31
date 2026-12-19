@@ -27,9 +27,11 @@ Mathematics and statistics faculty at Palomar College. Previously a research sci
 
 ### Repositories here
 
+[**predicting-benthic-fuel-cell-performance**](https://github.com/kvnjnr31/predicting-benthic-fuel-cell-performance). Reproduces the regression and prediction analysis of the 2020 RSC Advances paper above. Every published coefficient and statistic is a test case.
+
 [**Opto-Electronic-Chaos**](https://github.com/kvnjnr31/Opto-Electronic-Chaos). Nonlinear dynamics and feedback control in bistable optoelectronic systems. Circuit modeling against real-time measurement.
 
-[**Vibrating-Membrane**](https://github.com/kvnjnr31/Vibrating-Membrane). Particle transport by a vibrating membrane under variable tension. Code behind the master's thesis of the same name.
+[**Particle-Transport-Vibrating-String-Membrane**](https://github.com/kvnjnr31/Particle-Transport-Vibrating-String-Membrane). Particle transport by a vibrating membrane under variable tension. Code behind the master's thesis of the same name.
 
 ### Tools
 
